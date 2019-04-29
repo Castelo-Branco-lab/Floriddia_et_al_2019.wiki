@@ -82,7 +82,7 @@ Image analysis was performed with CellProfiler (Broad Institute, For download: h
 Automation of value extraction
 15) We partially automated the calculations using “Terminal” and the following code:
 
-
+Go to; https://github.com/Castelo-Branco-lab/Floriddia_et_al_2019/wiki/Command_line_value_extraction
 
 
 
