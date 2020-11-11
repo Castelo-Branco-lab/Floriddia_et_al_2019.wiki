@@ -43,7 +43,7 @@ gcblab@OL:~$   sort -u Tot_NucleiCount_tbl   | awk '{ if ( $1 !~ "ImageNumber" )
 2) Counting Tot Klk6+ Nuclei
 
 ```console
-gcblab@OL:~$ sort -u Tot_NucleiCount_tbl   | awk '{ if ( $1 !~ "ImageNumber" ) { print $1"\t"$3"\t"$5 }}' | awk '{ if ( $2 > 0  || $3 > 0 ) { print $1"\t"$2"\t"$3 }}'  | awk '{print $1,($2>4)? "Count3" : $2,($3>12)? "Count5" : $3}' | awk '{ print $1"\t"$2"\t"$4 } '  | cut -f 1,2 | sort | uniq -c | egrep Count3 | awk '{ print $2"\t"$1 } ' > Counts_Klk6Nuclei
+gcblab@OL:~$ sort -u Tot_NucleiCount_tbl   | awk '{ if ( $1 !~ "ImageNumber" ) { print $1"\t"$3"\t"$5 }}' | awk '{ if ( $2 > 0  || $3 > 0 ) { print $1"\t"$2"\t"$3 }}'  | awk '{print $1,($2>4)? "Count3" : $2,($3>12)? "Count5" : $3}' | awk '{ print $1"\t"$2"\t"$4 } '  | cut -f 1,2 | sort | uniq -c | egrep Count3  | awk '{ print $2"\t"$1 } ' >  Counts_Klk6Nuclei
 ```
 
 3) Counting Tot Ptgds+ Nuclei 
